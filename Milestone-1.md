@@ -1,4 +1,4 @@
-# Deliverables of Milestone 1
+# Deliverables of the milestone
 
 * [Project README](https://github.com/airavata-courses/Panorama/blob/dev/README.md):
 
