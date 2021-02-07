@@ -40,19 +40,19 @@ The user would be able to create albums after selecting some photos or while upl
 
 The user would be able to download the photos they want by selecting the photos or by selecting an album. The dialog for this would be as follows
 
-![download album]()
+![download album](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/download-album.png)
 
-![download photos]()
+![download photos](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/download-photos.png)
 
 8. Upload 
 
 By clicking on the upload button, the user would be able to select a single or multiple photos from their local device to be uploaded to Panorama, with the option to create an album while uploading
 
-![upload photos-1]()
+![upload photos-1](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/upload-photos-1.png)
 
-![upload photos-2]()
+![upload photos-2](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/upload-photos-2.png)
 
-![upload photos-3]()
+![upload photos-3](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/upload-photos-3.png)
 
 9. Each user would be able to view critical information about their account using the account overview page, which would look as follows
 
