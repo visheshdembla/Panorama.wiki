@@ -14,3 +14,6 @@ We have created rough mockups for some of the UIs that we are going to create in
 
 5. Conventions
 We have defined some conventions for the repository. This includes information about branches, issues, issue tags, milestone and PRs.
+
+6. Meeting Notes
+The release manager for each milestone will note down everything that was discussed during a meeting so that we have a record of all the things we've considered while making progress.
