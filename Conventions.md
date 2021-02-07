@@ -8,7 +8,7 @@
 
 Each milestone will have a release manager that would take care of the repository maintenance.
 
-## PR 
+## Pull Requests 
 
 Pull requests have to be approved by at least one person before they can be merged into the dev or the main branch.
 
