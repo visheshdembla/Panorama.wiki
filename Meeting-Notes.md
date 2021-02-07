@@ -1,4 +1,4 @@
-# Meeting Notes
+# Meeting Dates
 
 * [Jan 24, 2021](https://github.com/airavata-courses/Panorama/blob/dev/res/meetings/01-24.md)
 * [Jan 27, 2021](https://github.com/airavata-courses/Panorama/blob/dev/res/meetings/01-27.md)
