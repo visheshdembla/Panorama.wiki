@@ -9,10 +9,7 @@ Panorama is a photo storage and sharing application that is cloud-based. It is a
 ## Milestones
 
 * [One](https://github.com/airavata-courses/Panorama/wiki/Milestone-1):
-  The milestone includes deliverables related to the design and UX of the service.
-
-
-
+  The first project milestone is about delivering the project design, feature flow, wireframes and mock-up of the UX design.     
 
 ## People involved in the project
 [Ayisha Tabbassum](https://github.com/ayishacs)
