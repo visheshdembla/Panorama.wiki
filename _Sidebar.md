@@ -4,10 +4,12 @@ Milestones
 
 * [One](https://github.com/airavata-courses/Panorama/wiki/Milestone-1)
 
-    * Napkin Diagram
+    * [Napkin Diagram](https://github.com/airavata-courses/Panorama/wiki/Napkin-Diagram)
 
-    * Flow Diagram
+    * [Flow Diagram](https://github.com/airavata-courses/Panorama/wiki/Flow-Diagram)
 
-    * Mockups
+    * [Mockups](https://github.com/airavata-courses/Panorama/wiki/UI-Mockups)
 
-    * Conventions
+    * [Conventions](https://github.com/airavata-courses/Panorama/wiki/Conventions)
+    
+    * [Meeting Notes](https://github.com/airavata-courses/Panorama/wiki/Meeting-Notes)
