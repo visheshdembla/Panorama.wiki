@@ -5,6 +5,15 @@ Panorama is a cloud based photo storage and sharing application. It is a user fr
 ## What it would allow you!
 ![Napkin Diagram](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/napkin.png)
 
+
+## Milestones
+
+* [One](https://github.com/airavata-courses/Panorama/wiki/Milestone-1):
+  The milestone includes deliverables related to the design and UX of the service.
+
+
+
+
 ## People involved in the project
 [Ayisha Tabbassum](https://github.com/ayishacs)
 <br>
