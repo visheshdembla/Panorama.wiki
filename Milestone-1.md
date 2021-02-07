@@ -11,3 +11,6 @@ Flow diagram gives a general idea about the user flow when they are using the se
 
 4. UI Mockups
 We have created rough mockups for some of the UIs that we are going to create in our app which would give a general idea about how each interface would look, feel and work like.
+
+5. Conventions
+We have defined some conventions for the repository. This includes information about branches, issues, issue tags, milestone and PRs.
