@@ -1,32 +1,31 @@
 
 ## Overview
 
-The flow of the functionality would start from the homepage where the user would have multiple options to authenticate and access the service.
-From here, the user can invoke multiple functionalities provided by Panorama.
+The feature flow would start from the homepage where the user would have several options for authenticating the service and accessing it. The user can invoke various functionalities given by Panorama from here.
 
 ![login](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/user-flow-Login.png)
 
 
 ## View Photos
 
-The user would be able to view the photos uploaded by them as well as the photos that have been shared with them by other people. The user can view photos that belong to a particular album as well.
+The user will be able to access the images that they submitted as well as the photos that other individuals shared with them. Photos that also belong to a specific album can be viewed by the user.
 
 ![view photos](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/user-flow-View%20Photos.png)
 
 ## Share Photos
 
-As a user, I can share my albums or a number of selected photos with my friends and family. All I need to do is enter their email after deciding what to share. The flow of this would be as follows - 
+As a user, I can share with my friends and family my albums or a number of selected pictures. All I need to do is, after determining what to share, enter their email. The flow will be as follows:
 
 ![share photos](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/user-flow-Share%20Photos.png)
 
 ## Upload Photos
 
-A user can also upload photos from their local storage into Panorama and while uploading decide to add them to an existing album or create a new album and add these photos into that album.
+A user can also upload images to Panorama from their local storage and choose to add them to an existing album when uploading, or create a new album and add these photos to that album.
 
 ![upload photos](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/user-flow-Upload%20Photos.png)
 
 ## Download Photos
 
-Similarly, Panorama also provides the option to download photos or albums locally or transfer them to IU cloud storage.
+Similarly, Panorama also offers the option to locally download or upload images or albums to IU cloud storage.
 
 ![download photos](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/user-flow-Download%20Photos.png)
