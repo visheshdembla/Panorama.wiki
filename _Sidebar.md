@@ -2,7 +2,7 @@
 
 Milestones
 
-* [Deliverable-1](https://github.com/airavata-courses/Panorama/wiki/Milestone-1)
+* [One](https://github.com/airavata-courses/Panorama/wiki/Milestone-1)
 
     * [Napkin Diagram](https://github.com/airavata-courses/Panorama/wiki/Napkin-Diagram)
 
