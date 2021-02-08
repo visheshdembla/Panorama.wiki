@@ -56,7 +56,7 @@ By clicking on the upload button, the user would be able to select a single or m
 
 9. Each user would be able to view critical information about their account using the account overview page, which would look as follows
 
-![account overview]()
+![account overview](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/AccountOverview.JPG)
 
 10. In case a user forgets their password, they would be using the forget password functionality to reset the password. The mockup for this functionality is as follows -
 
