@@ -4,7 +4,7 @@ This is a rough draft of how the UIs would look like. We would keep on improving
 
 1. The login page
 
-![login]()
+![login](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/login_corrected.png)
 
 2. The Sign up page
 
