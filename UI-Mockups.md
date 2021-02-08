@@ -8,15 +8,15 @@ This is a rough draft of how the UIs would look like. We would keep on improving
 
 2. The Sign up page
 
-![sign up]()
+![sign up](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/signup.png)
 
 3. Photos page 
 
 When no photos are selected, the page would look like this, however, when we have some photos or albums selected, it would enable some of the options.
 
-![photos page without selection]()
+![photos page without selection](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/Panorama.png)
 
-![photos page with selection]()
+![photos page with selection](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/mockup/Panorama_Selected.png)
 
 4. Share dialog
 
