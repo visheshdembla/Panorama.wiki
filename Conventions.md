@@ -10,10 +10,6 @@
 * We have created the `dev` branch for development purposes, which would be merged into the `main` branch after every milestone.
 * Each feature/bug would have a separate branch. 
 
-## Release Manager
-
-Each milestone will have a release manager that would take care of the repository maintenance.
-
 ## Pull Requests 
 
 Pull requests have to be approved by at least one person before they can be merged into the dev or the main branch.
