@@ -1,3 +1,9 @@
+## Roles
+
+* Author: Author is responsible for the creation, assignment, pull requests, approvals, merging and closing of the issue.  
+* Contributor: Contributor provides additional support to Author with feedback, resources, and additional support if requested.
+* Reviewer: Reviewers provide feedback, reviews and approve the pull request to merge changes to the dev and main branch.
+* Release manager: Release manager is responsible for the project creation, maintaining Kanban Boards for the project and updating the status of each card as we progress in each milestone. 
 
 ## Branching 
 
