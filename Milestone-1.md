@@ -12,6 +12,9 @@
 
     Flow diagram gives a general idea about the user flow when they are using the service. We divided the task into multiple separate flows depending on the functionality to ensure that we have clean view of the flow.
 
+* [Architecture](https://github.com/airavata-courses/Panorama/wiki/Architecture-Diagram):
+   The diagram talks about the architecture of the project.
+
 * [UI Mockups](https://github.com/airavata-courses/Panorama/wiki/UI-Mockups):
 
     We have created rough mockups for some of the UIs that we are going to create in our app which would give a general idea about how each interface would look, feel and work like.
