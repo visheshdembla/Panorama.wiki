@@ -8,9 +8,9 @@ Milestones
 
     * [Flow Diagram](https://github.com/airavata-courses/Panorama/wiki/Flow-Diagram)
 
-    * [Mockups-Design1](https://github.com/airavata-courses/Panorama/wiki/UI-Mockups)
-    
-    * [Mockups-Design2](https://github.com/airavata-courses/Panorama/wiki/UI-Mockups-2)
+    * [Architecture](https://github.com/airavata-courses/Panorama/wiki/Architecture-Diagram)
+
+    * [UI Mockups](https://github.com/airavata-courses/Panorama/wiki/UI-Mockups)
 
     * [Conventions](https://github.com/airavata-courses/Panorama/wiki/Conventions)
     
