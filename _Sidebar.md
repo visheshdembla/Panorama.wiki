@@ -17,3 +17,9 @@ Milestones
     * [Meeting Notes](https://github.com/airavata-courses/Panorama/wiki/Meeting-Notes)
 
 * [Second](https://github.com/airavata-courses/Panorama/wiki/Milestone-2)
+
+    * [Front End UI](https://github.com/airavata-courses/Panorama/wiki/Front-End)
+
+    * [Back End Microservices](https://github.com/airavata-courses/Panorama/wiki/Back-End)
+
+
