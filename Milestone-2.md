@@ -2,7 +2,7 @@
 
 * [Project README]():
 
-    Description of the project, about how to download and run the application 
+    Description of the project and the information regarding how to download the application. Readme has the information regarding the npm packages to be installed and the steps to have the application running on your local systems. 
 
 * [Front End UI]():
     
@@ -10,7 +10,7 @@
 
 * [Back End Applications]():
 
-   Back end Microservices have been developed using python and java. The databases used are MongoDB, a Nosql Database for user service and File based storage for storing images. 
+   Back end Microservices have been developed using python and java. The databases used are MongoDB, a Nosql Database for user service and File based storage for storing images on the cloud. 
 
 * [Sequence Diagram]():
 
