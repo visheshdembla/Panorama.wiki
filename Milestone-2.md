@@ -13,4 +13,5 @@
    Back end Microservices have been developed using python and java. The databases used are MongoDB, a Nosql Database for user service and File based storage for storing images. 
 
 * [Sequence Diagram]():
+
    Sequence diagram has been created to help the user and reviewer understand the flow of function calls and request-response between different Microservices.
