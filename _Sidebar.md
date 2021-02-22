@@ -23,9 +23,3 @@ Milestones
     * [Microservices](https://github.com/airavata-courses/Panorama/wiki/Microservices)
 
     * [Sequence Flow Diagram](https://github.com/airavata-courses/Panorama/wiki/Sequence-Flow)
-
-    * [Design Flow Diagram](https://github.com/airavata-courses/Panorama/wiki/Design-Flow)
-
-
-
-
