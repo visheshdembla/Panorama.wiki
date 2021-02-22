@@ -13,8 +13,8 @@
    Back end Microservices have been developed using python and typescript. The databases used are MongoDB and Sqlite3.
 1. [auth](https://github.com/airavata-courses/Panorama/blob/dev/auth-service/README.md) 
 2. [session]()
-3. [gateway]()
-4. [user]()
+3. [gateway](https://github.com/airavata-courses/Panorama/blob/dev/gateway-service/README.md)
+4. [user](https://github.com/airavata-courses/Panorama/blob/dev/user-service/README.md)
 5. [image]()
 
 * [Design Flow Diagram]():
