@@ -20,7 +20,7 @@ Milestones
 
     * [Front End UI](https://github.com/airavata-courses/Panorama/wiki/Front-End)
 
-    * [Back End Microservices](https://github.com/airavata-courses/Panorama/wiki/Back-End)
+    * [Microservices](https://github.com/airavata-courses/Panorama/wiki/Back-End)
 
     * [Sequence Flow Diagram](https://github.com/airavata-courses/Panorama/wiki/Sequence-Flow)
 
