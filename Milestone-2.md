@@ -10,7 +10,7 @@
 
 * [Micro Services]():
 
-   Back end Microservices have been developed using python and java. The databases used are MongoDB, a Nosql Database for user service and File based storage for storing images on the cloud. 
+   Back end Microservices have been developed using python and typescript. The databases used are MongoDB and Sqlite3.
 1. [auth]()
 2. [session]()
 3. [gateway]()
