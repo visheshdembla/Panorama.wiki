@@ -1,1 +1,0 @@
-This page will provide a description of the back-end code development of different microservices as part of the Panorama application.
