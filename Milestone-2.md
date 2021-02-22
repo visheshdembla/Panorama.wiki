@@ -17,10 +17,6 @@
 4. [user](https://github.com/airavata-courses/Panorama/blob/dev/user-service/README.md)
 5. [image](https://github.com/airavata-courses/Panorama/blob/dev/image-service/README.md)
 
-* [Design Flow Diagram]():
-
-   Design Flow diagram is a high level diagram of front end UI with back end Microservices for giving users an overview of request response flow.
-
 * [Sequence Diagram]():
 
    Sequence diagram has been created to help the user and reviewer understand the flow of function calls and request-response between different Microservices.
