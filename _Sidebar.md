@@ -28,7 +28,7 @@ Milestones
 
     * [CI-CD](https://github.com/airavata-courses/Panorama/wiki/CI-CD-Architecture-of-Panorama-Application)
     
-    * [Jenkins Setup]()
+    * [Jenkins Setup](https://github.com/airavata-courses/Panorama/wiki/Jenkins-Setup---CI-CD)
 
     * [Build Jobs]()
 
