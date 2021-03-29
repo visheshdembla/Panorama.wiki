@@ -27,10 +27,10 @@ Milestones
 * [Third](https://github.com/airavata-courses/Panorama/wiki/Milestone-3)
 
     * [CI-CD](https://github.com/airavata-courses/Panorama/wiki/CI-CD-Architecture-of-Panorama-Application)
+
+    * [Kubernetes-and-Openstack-VM-Setup](https://github.com/airavata-courses/Panorama/wiki/Kubernetes-and-Openstack-VM-Setup)
     
     * [Jenkins Setup](https://github.com/airavata-courses/Panorama/wiki/Jenkins-Setup---CI-CD)
 
     * [Build Jobs](https://github.com/airavata-courses/Panorama/wiki/Build-Jobs)
-
-
-
+    
