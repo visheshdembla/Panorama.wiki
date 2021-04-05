@@ -1,4 +1,11 @@
-# Steps to create VMs on Openstack
+# Our setup
+
+Our setup of the Kubernetes consists of a master and two worker nodes, the IPs for which are given below:
+Master: 149.165.157.145
+Worker1: 149.165.156.181
+Worker2: 149.165.157.30
+
+## Steps to create VMs on Openstack
 
 1. Download openrc file for authentication from IU Cloud
    source TR-*-openrc.sh
