@@ -35,7 +35,14 @@ Follow the instructions for the Pipeline part,
 * Definition: Pipeline script from SCM
 * SCM: git
 * Repository URL: [https://github.com/airavata-courses/Panorama](https://github.com/airavata-courses/Panorama)
-* Branches to build: */appName-cd (or any branch)
+* Branches to build: */appName-cd 
+  panorama-cd
+  auth-cd 
+  user-cd
+  session-cd
+  session-log-cd
+  image-cd
+  gateway-cd
 * Script Path: auth-service/jenkinsFile (or any service)
 * Lightweight checkout: Checked
 * Save
