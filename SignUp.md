@@ -14,7 +14,7 @@ Load Testing of the service has been done by starting with 100 users and 100 req
 The signup service has been tested following the above approach. The following results were found.
 1. 100 users with 100 requests running 1 loop - 100 users with 100 requests running 1 loop – The average was found to be 100 requests processed at 823ms/sec. The throughput was 60.3/sec with all requests getting successfully processed.
 Graph -
-
+[Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_100_signup/Graph.png)
 
 
 
