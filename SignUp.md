@@ -66,7 +66,8 @@ Graph -
 Summary -
 ![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_1000_signup/Summary.png)
 
-10. 10000 users with 10000 requests using 1 loop - 
-Graph -
+10. 10000 users with 10000 requests using 1 loop - We found the system crashing at 10000 requests with 10000 users. The output used to stop at random requests each time.
+
+Conclusion - The signup function works as expected uptil 1000 users and 10000 requests. The average time taken is minimum for 100 users which increases with an increase in data entries. 
 
 
