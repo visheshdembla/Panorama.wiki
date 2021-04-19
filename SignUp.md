@@ -14,10 +14,59 @@ Load Testing of the service has been done by starting with 100 users and 100 req
 The signup service has been tested following the above approach. The following results were found.
 1. 100 users with 100 requests running 1 loop - 100 users with 100 requests running 1 loop – The average was found to be 100 requests processed at 823ms/sec. The throughput was 60.3/sec with all requests getting successfully processed.
 Graph -
-[Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_100_signup/Graph.png?raw=true)
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_100_signup/Graph.png?raw=true)
+Sumary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_100_signup/Summary.png)
+
+2. 100 users with 500 requests running 5 loops - The average was found to be 500 requests processed at 1806ms/sec. The throughput was 47.8/sec with all requests getting successfully processed. 
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_500_signup/graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_500_signup/summary.png)
+
+3. 100 users with 1000 requests running 10 loops - The average was found to be 1000 requests processed at 1880ms/sec. The throughput was 49.1/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_1000_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_1000_signup/Summary.png)
+
+4. 100 users with 10000 requests running 100 loops - The average was found to be 10000 requests processed at 2063ms/sec. The throughput was 48.2/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_10000_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/100_10000_signup/Summary.png)
+
+5. 500 users with 500 requests running 1 loop - The average was found to be 500 requests processed at 7341ms/sec. The throughput was 37.7/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_500_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_500_signup/Summary.png)
+
+6. 500 users with 1000 requests running 2 loops - The average was found to be 1000 requests processed at 8989ms/sec. The throughput was 42.7/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_1000_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_1000_signup/Summary.png)
+
+7. 500 users with 10000 requests using 20 loops - The average was found to be 10000 requests processed at 10212ms/sec. The throughput was 48.1/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_10000_signup/Summary.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/500_10000_signup/Graph.png)
+
+8. 1000 users with 1000 requests using 1 loop - The average was found to be 1000 requests processed at 14667ms/sec. The throughput was 39.1/sec with all requests getting successfully processed.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_1000_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_1000_signup/Summary.png)
+
+9. 1000 users with 10000 requests using 10 loops - The average was found to be 10000 requests processed at 20031ms/sec. The throughput was 47.5/sec with 9778 requests being processed correctly.
+Graph -
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_10000_signup/Graph.png)
+Summary -
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_1000_signup/Summary.png)
+
+10. 10000 users with 10000 requests using 1 loop - 
+Graph -
 
 
-
-
-
-Testing for Signup service had the following results
