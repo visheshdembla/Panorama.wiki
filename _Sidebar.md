@@ -37,4 +37,5 @@ Milestones
     
     * [LoadTesting using JMeter](https://github.com/airavata-courses/Panorama/wiki/Load-Testing-using-JMeter)
     * [SignUp using JMeter](https://github.com/airavata-courses/Panorama/wiki/SignUp)
+    * [SignIn using JMeter](https://github.com/airavata-courses/Panorama/wiki/SignIn)
     
