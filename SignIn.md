@@ -20,9 +20,9 @@ Sumary -
 
 2. 100 users with 500 requests running 5 loops - The average was found to be 500 requests processed at 1806ms/sec. The throughput was 47.8/sec with all requests getting successfully processed. 
 Graph -
-![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/100_500_signin/graph.png)
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/100_500_signin/Graph.png)
 Summary -
-![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/100_500_signin/summary.png)
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/100_500_signin/Summary.png)
 
 3. 100 users with 1000 requests running 10 loops - The average was found to be 1000 requests processed at 1880ms/sec. The throughput was 49.1/sec with all requests getting successfully processed.
 Graph -
@@ -44,9 +44,9 @@ Summary -
 
 6. 500 users with 1000 requests running 2 loops - The average was found to be 1000 requests processed at 8989ms/sec. The throughput was 42.7/sec with all requests getting successfully processed.
 Graph -
-![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/500_1000_signin/Graph.png)
+![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/500_1000_signin/graph.png)
 Summary -
-![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/500_1000_signin/Summary.png)
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/500_1000_signin/summary.png)
 
 7. 500 users with 10000 requests using 20 loops - The average was found to be 10000 requests processed at 10212ms/sec. The throughput was 48.1/sec with all requests getting successfully processed.
 Graph -
