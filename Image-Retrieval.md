@@ -14,7 +14,7 @@ The image retrieval service has been tested following the above approach. The fo
 Graph -
 ![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/image_get/100_100_image/Graph.png?raw=true)
 Sumary -
-![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/image_get/100_100_simage/Summary.png)
+![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/image_get/100_100_image/Summary.png)
 
 2. 100 users with 500 requests running 5 loops - The average was found to be 500 requests processed at 1847ms/sec. The throughput was 50.9/sec with all requests getting successfully processed. 
 Graph -
