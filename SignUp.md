@@ -74,5 +74,5 @@ Summary -
 
 10. 10000 users with 10000 requests using 1 loop - We found that Jmeter couldn't handle  10000 requests with 1 user. The output used to stop at random requests each time.
 
-Conclusion - The signup function works as expected uptil 1000 users and 10000 requests with approximately 30 requests not passing. This was handled by increasing the number of replicas to 2.
+Conclusion - The signup function works as expected uptil 1000 users and 10000 requests with approximately 300 requests not passing. This was handled by increasing the number of replicas to 2.
 
