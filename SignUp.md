@@ -66,8 +66,13 @@ Graph -
 Summary -
 ![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_1000_signup/Summary.png)
 
-10. 10000 users with 10000 requests using 1 loop - We found the system crashing at 10000 requests with 10000 users. The output used to stop at random requests each time.
+Since the requests were not processed for 1000 we increased the number of replicas to 2. Due to this an accuracy of 1000 queries processed can be seen.
+Graph -
+![Graph2](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_10000_signup/Graph%202.png)
+Summary -
+![Summary2](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signup/1000_10000_signup/Summary%202.png)
 
-Conclusion - The signup function works as expected uptil 1000 users and 10000 requests. The average time taken is minimum for 100 users which increases with an increase in data entries. 
+10. 10000 users with 10000 requests using 1 loop - We found that Jmeter couldn't handle  10000 requests with 1 user. The output used to stop at random requests each time.
 
+Conclusion - The signup function works as expected uptil 1000 users and 10000 requests with approximately 30 requests not passing. This was handled by increasing the number of replicas to 2.
 
