@@ -8,7 +8,6 @@ Load Testing of the service has been done by starting with 100 users and 100 req
 7.	500 users with 10000 requests running 20 loops
 8.	1000 users with 1000 requests running 1 loop
 9.	1000 users with 10000 requests running 10 loops
-10.	10000 users with 10000 requests running 1 loop.
 
 
 The signin service has been tested following the above approach. The following results were found.
@@ -66,9 +65,5 @@ Graph -
 Summary -
 ![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/1000_10000_signin/Summary.png)
 
+Conclusion - Using the above tests, it was found that the average time taken to process a login request increases with increase in time, however, the throughput, unlike signup function remains constant near 100 requests/second
 
-10. 10000 users with 10000 requests using 1 loop - The average was found to be 10000 requests processed at 3374ms/sec. The throughput was 306.7/sec with all requests being processed correctly.
-Graph -
-![Graph](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/10000_10000_signin/Screen%20Shot%202021-04-17%20at%202.17.26%20PM.png)
-Summary -
-![Summary](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/Milestone-4/signin/10000_10000_signin/Screen%20Shot%202021-04-17%20at%202.17.34%20PM.png)
