@@ -35,8 +35,10 @@ Milestones
     * [Build Jobs](https://github.com/airavata-courses/Panorama/wiki/Build-Jobs)
 * [Fourth](https://github.com/airavata-courses/Panorama/wiki/Load-Testing-using-JMeter)
     
-    * [LoadTesting using JMeter](https://github.com/airavata-courses/Panorama/wiki/Load-Testing-using-JMeter)
+    * [UI using JMeter](https://github.com/airavata-courses/Panorama/wiki/Load-Testing-using-JMeter)
     * [SignUp using JMeter](https://github.com/airavata-courses/Panorama/wiki/SignUp)
     * [SignIn using JMeter](https://github.com/airavata-courses/Panorama/wiki/SignIn)
     * [Image Storage using JMeter](https://github.com/airavata-courses/Panorama/wiki/Image-Store)
     * [Image Retrieval using JMeter](https://github.com/airavata-courses/Panorama/wiki/Image-Retrieval)
+    * [Fault Tolerance Testin](https://github.com/airavata-courses/Panorama/wiki/Fault-Tolerance-Testing)
+
