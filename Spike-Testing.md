@@ -22,32 +22,65 @@ We decided to test the system as a whole functionality to functionality as we we
 The sign in functionality works without any visible hiccups till 1000 users. On a single replica, the failure rate is about 0.20% for 1000 users and around 28% for 10000 simultaneous users. When the number of replicas is set to 2, the error rate for 1000 users falls to 0% and the error rate for 10000 users falls to just just below 8%. Thus, the system can handle more concurrent users with more replicas and the requests are being distributed properly among the pods.
 
 Here are the screenshots from the results for the JMeter Script Executions.
+For 500 users with one replica, 
 
 ![500-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-replica1.PNG)
 ![500-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-summary-replica1.PNG)
+
+For 500 users with two replica, 
+
 ![500-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-replica2.PNG)
 ![500-signin-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-summary-replica2.PNG)
+
+For 1000 users with one replica, 
+
 ![1000-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-replica1.PNG)
 ![1000-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-summary-replica1.PNG)
+
+For 1000 users with two replica, 
+
 ![1000-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-replica2.PNG)
 ![1000-signin-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-summary-replica2.PNG)
+
+For 10K users with one replica, 
+
 ![10k-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-replica1.PNG)
 ![10k-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-summary-replica1.PNG)
+
+For 10K users with two replica, 
+
 ![10k-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-replica2.PNG)
 
 ## Signup 
 The sign up functionality starts to break at around 1000 user created spike with an error rate of 3.40% and the error rate of 0.20% for 2 replicas. The service shows error rate of just 0.57% for 10000 users on 2 replicas.
 
+For 500 users with one replica, 
+
 [500-signup-replica1]
 [500-signup-replica1-summary]
+
+For 500 users with two replica, 
+
 [500-signup-replica2]
 [500-signup-replica2-summary]
+
+For 1000 users with one replica, 
+
 [1000-signup-replica1]
 [1000-signup-replica1-summary]
+
+For 1000 users with two replica, 
+
 [1000-signup-replica2]
 [1000-signup-replica2-summary]
+
+For 10K users with one replica, 
+
 [10k-signup-replica1]
 [10k-signup-replica1-summary]
+
+For 10K users with two replica, 
+
 [10k-signup-replica2]
 [10k-signup-replica2-summary]
 
@@ -55,15 +88,32 @@ The sign up functionality starts to break at around 1000 user created spike with
 
 The image related functionalities require significant time as they are dependent on external system calls. Hence the error rate for these functionalities are higher. The error rate for 10000 users on single replica is around 38.30% which goes down to 19.42% on 2 replicas. Surprisingly however, the functionalities show no error for 1000 users even on a single replica.
 
+For 500 users with one replica, 
+
 [500-image-replica1]
 [500-image-replica1-summary]
+
+For 500 users with two replica, 
+
 [500-image-replica2]
 [500-image-replica2-summary]
+
+For 1000 users with one replica, 
+
 [1000-image-replica1]
 [1000-image-replica1-summary]
+
+For 1000 users with two replica, 
+
 [1000-image-replica2]
 [1000-image-replica2-summary]
+
+For 10K users with one replica, 
+
 [10k-image-replica1]
 [10k-image-replica1-summary]
+
+For 10K users with two replica, 
+
 [10k-image-replica2]
 [10k-image-replica2-summary]
