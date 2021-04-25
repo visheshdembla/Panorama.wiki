@@ -23,18 +23,17 @@ The sign in functionality works without any visible hiccups till 1000 users. On 
 
 Here are the screenshots from the results for the JMeter Script Executions.
 
-[500-signin-replica1]
-[500-signin-replica1-summary]
-[500-signin-replica2]
-[500-signin-replica2-summary]
-[1000-signin-replica1]
-[1000-signin-replica1-summary]
-[1000-signin-replica2]
-[1000-signin-replica2-summary]
-[10k-signin-replica1]
-[10k-signin-replica1-summary]
-[10k-signin-replica2]
-[10k-signin-replica2-summary]
+![500-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-replica1.PNG)
+![500-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-summary-replica1.PNG)
+![500-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-replica2.PNG)
+![500-signin-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/500-signin-sync-summary-replica2.PNG)
+![1000-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-replica1.PNG)
+![1000-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-summary-replica1.PNG)
+![1000-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-replica2.PNG)
+![1000-signin-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/1000-signin-sync-summary-replica2.PNG)
+![10k-signin-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-replica1.PNG)
+![10k-signin-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-summary-replica1.PNG)
+![10k-signin-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/signin/10K-signin-sync-replica2.PNG)
 
 ## Signup 
 The sign up functionality starts to break at around 1000 user created spike with an error rate of 3.40% and the error rate of 0.20% for 2 replicas. The service shows error rate of just 0.57% for 10000 users on 2 replicas.
