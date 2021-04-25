@@ -56,33 +56,23 @@ The sign up functionality starts to break at around 1000 user created spike with
 
 For 500 users with one replica, 
 
-[500-signup-replica1]
-[500-signup-replica1-summary]
-
-For 500 users with two replica, 
-
-[500-signup-replica2]
-[500-signup-replica2-summary]
+![500-signup-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/500-sync-threads.PNG)
+![500-signup-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/500-signup-sync.PNG)
 
 For 1000 users with one replica, 
 
-[1000-signup-replica1]
-[1000-signup-replica1-summary]
+![1000-signup-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/1000-signup-sync.PNG)
+![1000-signup-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/1000-signup-sync-summary.PNG)
 
 For 1000 users with two replica, 
 
-[1000-signup-replica2]
-[1000-signup-replica2-summary]
-
-For 10K users with one replica, 
-
-[10k-signup-replica1]
-[10k-signup-replica1-summary]
+![1000-signup-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/1000-signup-sync-2-replicas.PNG)
+![1000-signup-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/1000-signup-sync-summary-2-replicas.PNG)
 
 For 10K users with two replica, 
 
-[10k-signup-replica2]
-[10k-signup-replica2-summary]
+![10k-signup-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/10k-signup-sync-2-replicas.PNG)
+![10k-signup-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/singup/10K-signup-sync-summary-2-replicas.PNG)
 
 ## Image Functionalities
 
@@ -90,30 +80,30 @@ The image related functionalities require significant time as they are dependent
 
 For 500 users with one replica, 
 
-[500-image-replica1]
-[500-image-replica1-summary]
+![500-image-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/500-image-sync-replica1.PNG)
+![500-image-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/500-image-sync-summary-replica1.PNG)
 
 For 500 users with two replica, 
 
-[500-image-replica2]
-[500-image-replica2-summary]
+![500-image-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/500-image-sync-replica2.PNG)
+![500-image-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/500-image-sync-summary-replica2.PNG)
 
 For 1000 users with one replica, 
 
-[1000-image-replica1]
-[1000-image-replica1-summary]
+![1000-image-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/1000-image-sync-replica1.PNG)
+![1000-image-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/1000-image-sync-summary-replica1.PNG)
 
 For 1000 users with two replica, 
 
-[1000-image-replica2]
-[1000-image-replica2-summary]
+![1000-image-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/1000-image-sync-replica2.PNG)
+![1000-image-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/1000-image-sync-summary-replica2.PNG)
 
 For 10K users with one replica, 
 
-[10k-image-replica1]
-[10k-image-replica1-summary]
+![10k-image-replica1](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-replica1.PNG)
+![10k-image-replica1-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-summary-replica1.PNG)
 
 For 10K users with two replica, 
 
-[10k-image-replica2]
-[10k-image-replica2-summary]
+![10k-image-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-summary-replica2.PNG)
+![10k-image-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-summary-replica2.PNG)
