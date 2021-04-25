@@ -41,4 +41,6 @@ Milestones
     * [Image Storage using JMeter](https://github.com/airavata-courses/Panorama/wiki/Image-Store)
     * [Image Retrieval using JMeter](https://github.com/airavata-courses/Panorama/wiki/Image-Retrieval)
     * [Fault Tolerance Testing](https://github.com/airavata-courses/Panorama/wiki/Fault-Tolerance-Testing)
+    * [Spike Testing](https://github.com/airavata-courses/Panorama/wiki/Spike-Testing)
+
 
