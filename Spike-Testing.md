@@ -110,6 +110,6 @@ For 10K users with two replica,
 
 Spike testing results with 3 replicas
 
-[10k - ui - Response Times](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
+![10k - ui - Response Times](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
 
-[10k-ui-responsetimes-overview](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
+![10k-ui-responsetimes-overview](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
