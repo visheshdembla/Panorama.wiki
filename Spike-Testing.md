@@ -120,3 +120,5 @@ Spike testing results with 3 replicas and 1000 users
 
 ![1k - ui- Throughput](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/Throughput1000ThreadsOverTime.JPG)
 
+![10k - ui - Response time distribution](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeDistribution10000concurrentusers.JPG)
+
