@@ -105,3 +105,8 @@ For 10K users with two replica,
 
 ![10k-image-replica2](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-summary-replica2.PNG)
 ![10k-image-replica2-summary](https://github.com/airavata-courses/Panorama/blob/dev/JMX/spike-testing/image/10K-image-sync-summary-replica2.PNG)
+
+# UI
+Spike testing results with 3 replicas
+[10k - ui - Response Times](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
+[10k-ui-responsetimes-overview](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
