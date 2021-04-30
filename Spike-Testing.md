@@ -108,8 +108,15 @@ For 10K users with two replica,
 
 # UI
 
-Spike testing results with 3 replicas
+Spike testing results with 3 replicas and 10000 users
 
 ![10k - ui - Response Times](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimeOverview10000concurrentusers.JPG)
 
 ![10k- ui - Spike testing results](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/TimevsThreads10000concurrentusers.JPG)
+
+Spike testing results with 3 replicas and 1000 users
+
+![1k - ui- Response times](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/ResponseTimesfor1000Threads3Pods.JPG)
+
+![1k - ui- Throughput](https://github.com/airavata-courses/Panorama/blob/Load-testing/JMX/ui/ScreenshotsofTestResults/Throughput1000ThreadsOverTime.JPG)
+
