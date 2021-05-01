@@ -51,9 +51,12 @@ Cluster 1: `149.165.171.5`
 
 Cluster 2: `129.114.16.204`
 
+SSH Command: `ssh centos@<clusterIP>`
+
 Postman Collection: [Link](https://github.com/airavata-courses/Panorama/blob/dev/Gateway%20Testing.postman_collection.json)
 
 Front-End IP: `149.165.171.5:30800` and  `129.114.16.204:30800`
+
 
 Gateway IP: `149.165.171.5:30200` and  `129.114.16.204:30200`
 
