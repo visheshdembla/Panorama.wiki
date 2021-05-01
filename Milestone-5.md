@@ -62,6 +62,23 @@ Jenkins Instance: `http://149.165.171.218:8080/`
 Please reach out to Vishesh in case of any further clarifications.
 
 
+### Other changes done as part of this milestone
+
+Following are some of the changes done with this milestone.
+
+1. Implemented `share-service` backend service to allow users to share and unshare images with other images.
+
+2. Fixed the persistent DNS resolution issue with the Kubernetes setup.
+
+3. Migrated `image-service` from `SQLite` to `MongoDB`
+
+4. Made changes to the UI to complete some of the left over functionalities from the previous release.
+
+5. Started working on `notification-service` that is supposed to work with asynchronous communication using `RabbitMQ` with `share-service`.
+
+6. Fixed a long running security access issue with OpenShift containers by figuring out the appropriate permissions required to run containers as root.
+
+7. Fixed issues that were pending due to delay in service integration from previous milestone which required multiple code changes.
 
 
  
