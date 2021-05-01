@@ -1,8 +1,8 @@
 # Deliverables of the milestone
 
-* [User Interface]():
+## Front-End (https://github.com/airavata-courses/Panorama/blob/dev/panorama-ui/react-ui/README.md)
     
-* [Backend Microservices](https://github.com/airavata-courses/Panorama/wiki/Microservices):
+## Backend Microservices
 
 1. [Authentication](https://github.com/airavata-courses/Panorama/blob/dev/auth-service/README.md) 
 2. [User Session](https://github.com/airavata-courses/Panorama/blob/dev/session-service/README.md)
