@@ -4,11 +4,11 @@ Panorama is a photo storage and sharing application that is cloud-based. It is a
 
 ## Sections
 
-* [Design and Overview](https://github.com/airavata-courses/Panorama/wiki/Milestone-1)    
-* [Implementation Details](https://github.com/airavata-courses/Panorama/wiki/Milestone-2)
-* [Deployment Setup](https://github.com/airavata-courses/Panorama/wiki/Milestone-3)
-* [Metrics and Testing](https://github.com/airavata-courses/Panorama/wiki/Milestone-4)
-* [Cluster Information](https://github.com/airavata-courses/Panorama/wiki/Milestone-5)
+* [Design and Overview (milestone 1)](https://github.com/airavata-courses/Panorama/wiki/Milestone-1)    
+* [Implementation Details (milestone 2)](https://github.com/airavata-courses/Panorama/wiki/Milestone-2)
+* [Deployment Setup (milestone 3)](https://github.com/airavata-courses/Panorama/wiki/Milestone-3)
+* [Metrics and Testing (milestone 4)](https://github.com/airavata-courses/Panorama/wiki/Milestone-4)
+* [Cloud Native Compliance Deployment (milestone 5)](https://github.com/airavata-courses/Panorama/wiki/Milestone-5)
 
 ## Functionalities
 ![Napkin Diagram](https://github.com/airavata-courses/Panorama/blob/dev/res/imgs/milestone-1/napkin.png)
