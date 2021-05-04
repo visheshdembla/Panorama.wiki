@@ -1,4 +1,4 @@
-# Prometheus Monitoring Setup for kubernetes cluster
+# Prometheus Monitoring Setup for Kubernetes Cluster
 
 Prometheus is an open-source monitoring framework. It provides monitoring capabilities for the Kubernetes container orchestration platform.
 We have used prometheus, grafana, kube state metrics and node exporter for our monitoring setup
