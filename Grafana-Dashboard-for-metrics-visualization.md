@@ -1,3 +1,4 @@
+A Grafana dashboard is a powerful open source analytical and visualization tool that consists of multiple individual panels arranged in a grid. 
 Using Grafana we can create dashboards from Prometheus metrics to monitor the kubernetes cluster. we have written all the PromQL queries for the dashboards.
 
 ### Tasks accomplished:
