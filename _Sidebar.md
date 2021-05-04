@@ -44,6 +44,3 @@ Milestones
     * [Spike Testing](https://github.com/airavata-courses/Panorama/wiki/Spike-Testing)
 
 * [Fifth](https://github.com/airavata-courses/Panorama/wiki/Milestone-5)
-
-    * [Prometheus](https://github.com/airavata-courses/Panorama/wiki/Kubernetes-Cluster-Monitoring-using-Prometheus)
-    * [Grafana](https://github.com/airavata-courses/Panorama/wiki/Grafana-Dashboard-for-metrics-visualization)
