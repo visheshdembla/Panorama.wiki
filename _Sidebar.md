@@ -45,4 +45,4 @@ Milestones
 
 * [Fifth](https://github.com/airavata-courses/Panorama/wiki/Milestone-5)
 
-     [Prometheus](https://github.com/airavata-courses/Panorama/wiki/Kubernetes-Cluster-Monitoring-using-Prometheus)
+    * [Prometheus](https://github.com/airavata-courses/Panorama/wiki/Kubernetes-Cluster-Monitoring-using-Prometheus)
